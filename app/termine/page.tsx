@@ -1,3 +1,4 @@
+import { Suspense } from 'react';
 import { connection } from 'next/server';
 import { events, type EventKind, type TermineEvent } from './events';
 
@@ -60,7 +61,7 @@ function Upcoming({ event, featured }: { event: TermineEvent; featured: boolean 
   );
 }
 
-export default async function TerminePage() {
+async function TermineLists() {
   await connection();
 
   const now = new Date();
@@ -87,17 +88,7 @@ export default async function TerminePage() {
   }
 
   return (
-    <main className="mx-auto w-full max-w-4xl px-6 py-16">
-      <h1 className="text-center font-serif text-4xl">Termine</h1>
-      <ul className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm text-stone-600">
-        {legend.map((item) => (
-          <li key={item.kind} className="flex items-center gap-2">
-            <span className={`inline-block h-4 w-4 ${item.swatch}`} />
-            {item.label}
-          </li>
-        ))}
-      </ul>
-
+    <>
       {upcoming.length > 0 ? (
         <div className="mt-14 space-y-6">
           {upcoming.map((event, index) => (
@@ -143,6 +134,26 @@ export default async function TerminePage() {
           </details>
         ))}
       </div>
+    </>
+  );
+}
+
+export default function TerminePage() {
+  return (
+    <main className="mx-auto w-full max-w-4xl px-6 py-16">
+      <h1 className="text-center font-serif text-4xl">Termine</h1>
+      <ul className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm text-stone-600">
+        {legend.map((item) => (
+          <li key={item.kind} className="flex items-center gap-2">
+            <span className={`inline-block h-4 w-4 ${item.swatch}`} />
+            {item.label}
+          </li>
+        ))}
+      </ul>
+
+      <Suspense fallback={<p className="mt-14 text-center text-sm text-stone-500">Termine werden geladen.</p>}>
+        <TermineLists />
+      </Suspense>
     </main>
   );
 }
