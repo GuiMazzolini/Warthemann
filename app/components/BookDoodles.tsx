@@ -14,10 +14,12 @@ function OpenBook({ className }: { className?: string }) {
 
 function ClosedBook({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 64 84" className={className} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M16 10h30c4 0 6 2 6 6v56c0 2-4 4-8 3-6-2-16-2-22 1-4 2-8 1-8-2V14c0-3 1-4 2-4z" />
-      <path d="M16 14h28" strokeWidth="1.2" />
-      <path d="M22 10v-4h8v6" />
+    <svg viewBox="0 0 86 96" className={className} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M8 30l22-16h50L58 30" />
+      <path d="M58 30l22-16v60L58 90V30z" />
+      <path d="M62 46l14-10M62 56l14-10M62 66l14-10M62 76l14-10" strokeWidth="1.2" />
+      <path d="M8 30h50v60H8z" />
+      <path d="M20 30v60M22 32l14-10" strokeWidth="1.2" />
     </svg>
   );
 }

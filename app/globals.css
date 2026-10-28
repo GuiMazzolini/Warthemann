@@ -3,7 +3,7 @@
 :root {
   --background: #ffffff;
   --foreground: #2c2416;
-  --card: #f6f1e7;
+  --card: #e2e8ee;
 }
 
 @theme inline {
@@ -12,6 +12,7 @@
   --color-card: var(--card);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-hand: var(--font-caveat), cursive;
 }
 
 @media (prefers-color-scheme: dark) {

@@ -3,6 +3,10 @@ export const groups = [
       id: 'kitas',
       nav: 'Kitas',
       title: 'Für Kitas',
+      images: [
+        { src: '/angebote/kitas-left.jpg', alt: 'Ein Stapel Bücher' },
+        { src: '/angebote/kitas-right.jpg', alt: 'Ein Buch auf einem Holztisch' },
+      ],
       offers: [
         {
           title: 'Bildersuche',
@@ -29,6 +33,10 @@ export const groups = [
       id: 'grundschule',
       nav: 'Grundschule',
       title: 'Grundschulen',
+      images: [
+        { src: '/angebote/grundschule-left.jpg', alt: 'Regale in einer Bibliothek' },
+        { src: '/angebote/grundschule-right.jpg', alt: 'Bücher nebeneinander' },
+      ],
       offers: [
         {
           title: 'In 90 Minuten um die Welt',
@@ -47,6 +55,10 @@ export const groups = [
       id: 'sekundarstufe',
       nav: 'Sekundarstufe',
       title: 'Sekundarstufe',
+      images: [
+        { src: '/angebote/sekundarstufe-left.jpg', alt: 'Ein langes Bücherregal' },
+        { src: '/angebote/sekundarstufe-right.jpg', alt: 'Ein Stapel Bücher' },
+      ],
       offers: [
         {
           title: 'Top oder Flop',
@@ -66,6 +78,10 @@ export const groups = [
       id: 'fortbildungen',
       nav: 'Fortbildungen',
       title: 'Fortbildungen',
+      images: [
+        { src: '/angebote/fortbildungen-left.jpg', alt: 'Bunte Buchrücken' },
+        { src: '/angebote/fortbildungen-right.jpg', alt: 'Ein aufgeschlagenes Buch im Gras' },
+      ],
       offers: [
         {
           title: 'Neue Bücher',
@@ -89,6 +105,10 @@ export const groups = [
       id: 'lesekreise',
       nav: 'Lesekreise',
       title: 'Lesekreise',
+      images: [
+        { src: '/angebote/lesekreise-left.jpg', alt: 'Ein aufgeschlagenes Buch zwischen Bücherstapeln' },
+        { src: '/angebote/lesekreise-right.jpg', alt: 'Bücher in Kisten' },
+      ],
       offers: [
         {
           title: 'Bücher für Lesekreise',

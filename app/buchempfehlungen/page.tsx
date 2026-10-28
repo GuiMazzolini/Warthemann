@@ -1,5 +1,4 @@
 import { BookCard } from './BookCard';
-import { BookDoodles } from './BookDoodles';
 
 const cardColor = {
   kinder: 'bg-[#d7e6f2]',
@@ -62,8 +61,6 @@ const books: {
 
 export default function Buchempfehlungen() {
   return (
-    <div className="relative">
-      <BookDoodles />
       <main className="relative z-10 mx-auto w-full max-w-4xl px-6 py-16">
         <h1 className="text-center font-serif text-4xl">Buchempfehlungen</h1>
         <div className="mt-12 space-y-14">
@@ -77,6 +74,5 @@ export default function Buchempfehlungen() {
           ))}
         </div>
       </main>
-    </div>
   );
 }

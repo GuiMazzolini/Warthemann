@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SiteHeader } from './components/SiteHeader'
 import "./globals.css";
 import { Fraunces, Geist } from "next/font/google";
+import { BookDoodles } from './components/BookDoodles'
 
 const fraunces = Fraunces({
   subsets: ["latin"],
@@ -27,7 +28,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <SiteHeader />
-        {children}
+        <div className="relative flex-1">
+          <BookDoodles />
+          <div className="relative z-10">{children}</div>
+        </div>
       </body>
     </html>
   );
