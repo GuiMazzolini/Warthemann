@@ -1,8 +1,8 @@
 import { BookCard } from './BookCard';
 
 const cardColor = {
-  kinder: 'bg-[#d7e6f2]',
-  jugend: 'bg-[#f3e0d4]',
+  kinder: 'bg-kinder',
+  jugend: 'bg-jugend',
   erwachsene: 'bg-card',
 };
 

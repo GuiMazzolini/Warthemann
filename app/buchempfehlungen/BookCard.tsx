@@ -1,6 +1,6 @@
 'use client';
 
-import { useLayoutEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 
 type Book = {
   title: string;
@@ -29,23 +29,34 @@ export function BookCard({
   useLayoutEffect(() => {
     const element = card.current;
     if (!element) return;
+    element.style.transition = 'none';
+    setPhase('off');
+  }, []);
+
+  useEffect(() => {
+    const element = card.current;
+    if (!element || phase !== 'off') return;
+
+    const show = () => {
+      element.getBoundingClientRect();
+      element.style.transition = '';
+      setPhase('in');
+    };
 
     const inView = () => {
       const box = element.getBoundingClientRect();
       return box.top < window.innerHeight * 0.85 && box.bottom > 0;
     };
 
-    setPhase('off');
-
     if (inView()) {
-      const frame = requestAnimationFrame(() => setPhase('in'));
+      const frame = requestAnimationFrame(show);
       return () => cancelAnimationFrame(frame);
     }
 
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (!entry.isIntersecting) return;
-        setPhase('in');
+        show();
         observer.disconnect();
       },
       { threshold: 0.2 },
@@ -53,7 +64,7 @@ export function BookCard({
 
     observer.observe(element);
     return () => observer.disconnect();
-  }, []);
+  }, [phase]);
 
   const fromSide = imageFirst ? 'lg:-translate-x-10 lg:opacity-0' : 'lg:translate-x-10 lg:opacity-0';
   const motion =
@@ -62,7 +73,7 @@ export function BookCard({
   return (
     <article
       ref={card}
-      className={`-mx-6 border-y border-stone-300 px-6 py-12 text-left text-stone-900 transition duration-700 ease-out sm:px-10 lg:mx-0 lg:border lg:px-14 lg:py-16 motion-reduce:translate-x-0 motion-reduce:opacity-100 ${colorClass} ${motion}`}
+      className={`-mx-6 border-y border-stone-300 px-6 py-12 text-left text-stone-900 transition duration-2000 ease-out sm:px-10 lg:mx-0 lg:border lg:px-14 lg:py-16 motion-reduce:translate-x-0 motion-reduce:opacity-100 ${colorClass} ${motion}`}
     >
       <div
         className={`grid items-start gap-10 lg:items-center lg:gap-0 ${
