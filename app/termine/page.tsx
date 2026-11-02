@@ -32,13 +32,19 @@ function DateBlock({ day, month, size }: { day: string; month: string; size: 'fe
 function Upcoming({ event, featured }: { event: TermineEvent; featured: boolean }) {
   return (
     <article
-      className={`-mx-6 flex flex-col items-center gap-6 px-6 text-center text-stone-900 sm:flex-row sm:items-center sm:gap-10 sm:text-left lg:mx-0 ${
+      className={`group/card -mx-6 flex flex-col items-center gap-6 px-6 text-center text-stone-900 transition duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_14px_32px_rgba(44,36,22,0.10)] motion-reduce:transition-none motion-reduce:hover:translate-y-0 sm:flex-row sm:items-center sm:gap-10 sm:text-left lg:mx-0 ${
         featured ? 'py-14 sm:px-12' : 'py-10 sm:px-10'
       } bg-card`}
     >
       <DateBlock day={event.day} month={event.month} size={featured ? 'featured' : 'next'} />
       <div>
-        <h2 className={`font-serif ${featured ? 'text-3xl' : 'text-2xl'}`}>{event.title}</h2>
+        <h2
+          className={`w-fit border-b border-transparent pb-2 font-serif transition-colors duration-300 group-hover/card:border-[#c4a574] ${
+            featured ? 'text-3xl' : 'text-2xl'
+          }`}
+        >
+          {event.title}
+        </h2>
         <p className="mt-2 leading-relaxed text-stone-700">{event.place}</p>
       </div>
     </article>

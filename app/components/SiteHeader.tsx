@@ -3,6 +3,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
+import { useEffect, useState } from 'react'
 
 const links = [
   { href: '/angebote', label: 'Angebote' },
@@ -15,6 +16,20 @@ const links = [
 export function SiteHeader() {
   const pathname = usePathname()
   const isHome = pathname === '/'
+  const [open, setOpen] = useState(false)
+
+  useEffect(() => {
+    setOpen(false)
+  }, [pathname])
+
+  useEffect(() => {
+    if (!open) return
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setOpen(false)
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [open])
 
   return (
     <header>
@@ -42,24 +57,75 @@ export function SiteHeader() {
         </div>
       )}
 
-      <nav className="flex flex-wrap items-center justify-between gap-4 border-b border-stone-200 bg-white px-6 py-4">
-        {!isHome && (
-          <Link href="/" className="font-serif text-xl text-stone-900">
-            Bücher erleben
-          </Link>
-        )}
-        <ul className={`flex flex-wrap gap-x-6 gap-y-2 text-md ${isHome ? 'mx-auto' : ''}`}>
-          {links.map((link) => (
-            <li key={link.href}>
-              <Link
-                href={link.href}
-                className={pathname === link.href ? 'text-stone-900 underline' : 'text-stone-600'}
-              >
-                {link.label}
-              </Link>
-            </li>
-          ))}
-        </ul>
+      <nav className="border-b border-stone-200 bg-white px-6 py-4">
+        <div className="flex items-center justify-between gap-4">
+          {!isHome && (
+            <Link href="/" className="font-serif text-xl text-stone-900">
+              Bücher erleben
+            </Link>
+          )}
+          <button
+            type="button"
+            className="ml-auto inline-flex items-center gap-3 md:hidden"
+            aria-expanded={open}
+            aria-controls="site-menu"
+            onClick={() => setOpen((value) => !value)}
+          >
+            <span className="flex w-6 flex-col gap-1.5" aria-hidden>
+              <span
+                className={`h-0.5 w-6 origin-center bg-stone-900 transition duration-300 motion-reduce:transition-none ${open ? 'translate-y-2 rotate-45' : ''}`}
+              />
+              <span
+                className={`h-0.5 w-6 bg-stone-900 transition duration-300 motion-reduce:transition-none ${open ? 'opacity-0' : ''}`}
+              />
+              <span
+                className={`h-0.5 w-6 origin-center bg-stone-900 transition duration-300 motion-reduce:transition-none ${open ? '-translate-y-2 -rotate-45' : ''}`}
+              />
+            </span>
+          </button>
+          <ul className={`hidden flex-wrap gap-x-6 gap-y-2 text-md md:flex ${isHome ? 'mx-auto' : ''}`}>
+            {links.map((link) => (
+              <li key={link.href}>
+                <Link
+                  href={link.href}
+                  className={pathname === link.href ? 'text-stone-900 underline' : 'text-stone-600'}
+                >
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div
+          id="site-menu"
+          inert={!open}
+          className={`grid transition-[grid-template-rows] duration-300 ease-out motion-reduce:transition-none md:hidden ${
+            open ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'
+          }`}
+        >
+          <div className="min-h-0 overflow-hidden">
+            <ul className="border-t border-[#d2a55e] pb-5">
+              {links.map((link) => {
+                const current = pathname === link.href
+                return (
+                  <li key={link.href}>
+                    <Link
+                      href={link.href}
+                      onClick={() => {
+                      window.setTimeout(() => setOpen(false), 0)
+                    }}
+                      className={`mt-4 block w-fit font-serif text-2xl ${
+                        current ? 'border-b border-[#c4a574] text-stone-900' : 'text-stone-600'
+                      }`}
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                )
+              })}
+            </ul>
+          </div>
+        </div>
       </nav>
     </header>
   )
