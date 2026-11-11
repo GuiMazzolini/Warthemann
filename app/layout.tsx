@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SiteFooter } from './components/SiteFooter'
 import { SiteHeader } from './components/SiteHeader'
 import "./globals.css";
 import { Fraunces, Geist } from "next/font/google";
@@ -32,6 +33,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <BookDoodles />
           <div className="relative z-10">{children}</div>
         </div>
+        <SiteFooter />
       </body>
     </html>
   );
