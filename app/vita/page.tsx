@@ -20,10 +20,10 @@ export default function Vita() {
 
       <section className="mt-16 bg-card px-8 py-12 text-stone-900 sm:px-14 sm:py-16">
         <h2 className="font-serif text-2xl">Lebenslauf</h2>
-        <ol className="mt-8 space-y-8 border-l border-stone-300 pl-8">
+        <ol className="mt-8 space-y-8 border-l border-[#8a4510] pl-8">
           {life.map((entry) => (
             <li key={entry.year}>
-              <p className="font-serif text-[#c4a574]">{entry.year}</p>
+              <p className="font-serif text-[#8a4510]">{entry.year}</p>
               <p className="mt-1 leading-relaxed">{entry.text}</p>
             </li>
           ))}

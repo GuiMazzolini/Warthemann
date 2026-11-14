@@ -1,5 +1,3 @@
-export type EventKind = 'schule' | 'oeffentlich' | 'fortbildung' | 'lesekreis';
-
 export type TermineEvent = {
   id: string;
   start: string;
@@ -8,7 +6,6 @@ export type TermineEvent = {
   month: string;
   place: string;
   title: string;
-  kind: EventKind;
 };
 
 export const events: TermineEvent[] = [
@@ -20,7 +17,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "Gemeindebücherei Opfenbach",
     title: "„Ein Abend voller Geschichten“ – Vorstellung neuer Romane und Krimis",
-    kind: "oeffentlich",
   },
   {
     id: "2026-11-20-1",
@@ -30,7 +26,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "Begegnungsstätte und Gemeindebücherei Amtzell",
     title: "„Schlemmen und Schmökern“ – Anmeldung bei der Begegungsstätte Amtzell",
-    kind: "oeffentlich",
   },
   {
     id: "2026-11-06-2",
@@ -40,7 +35,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "Akademie für kulturelle Bildung, Remscheid/Arbeitskreis für Jugendliteratur e.V.",
     title: "Fortbildung: „Literatur braucht Raum! Leseräume gestalten, Zugänge öffnen“",
-    kind: "fortbildung",
   },
   {
     id: "2026-11-05-3",
@@ -50,7 +44,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "„Wohnen Plus“ in Wangen",
     title: "Öffentliche Buchvorstellung: Romane, Krimis und noch viel mehr, Anmeldung bei Christine Bretzel im „Käsehimmel“",
-    kind: "oeffentlich",
   },
   {
     id: "2026-10-29-4",
@@ -60,7 +53,6 @@ export const events: TermineEvent[] = [
     month: "Okt",
     place: "Frauen unterwegs – St. Christina in Weingarten",
     title: "Buchvorstellung",
-    kind: "oeffentlich",
   },
   {
     id: "2026-10-08-5",
@@ -70,7 +62,6 @@ export const events: TermineEvent[] = [
     month: "Okt",
     place: "Buchmesse Frankfurt",
     title: "Zwei Tage Bücherglück!!",
-    kind: "fortbildung",
   },
   {
     id: "2026-09-19-6",
@@ -80,7 +71,6 @@ export const events: TermineEvent[] = [
     month: "Sep",
     place: "Stadtbücherei Wagen",
     title: "Treffen des Leseclubs „Die fantastischen Lesewesen“",
-    kind: "lesekreis",
   },
   {
     id: "2026-08-07-7",
@@ -90,7 +80,6 @@ export const events: TermineEvent[] = [
     month: "Aug",
     place: "Kulturnacht in Wangen",
     title: "„Glücksbooks“ – 'mal eine etwas andere Buchvorstellung! Der Jugendleseclub „Die fantastischen Lesewesen“ präsentieren auf kurzweilige Art ihre Lieblingsbücher",
-    kind: "lesekreis",
   },
   {
     id: "2026-07-21-8",
@@ -100,7 +89,6 @@ export const events: TermineEvent[] = [
     month: "Jul",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringer“ – Philosophieren mit Kindern in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2026-07-18-9",
@@ -110,7 +98,6 @@ export const events: TermineEvent[] = [
     month: "Jul",
     place: "Stadtbücherei Wagen",
     title: "Treffen des Leseclubs „Die fantastischen Lesewesen“",
-    kind: "lesekreis",
   },
   {
     id: "2026-07-17-10",
@@ -120,7 +107,6 @@ export const events: TermineEvent[] = [
     month: "Jul",
     place: "Grundschule Wolfegg",
     title: "„in 90 Minuten mit Büchern um die Welt – Klasse 4“",
-    kind: "schule",
   },
   {
     id: "2026-07-02-11",
@@ -130,7 +116,6 @@ export const events: TermineEvent[] = [
     month: "Jul",
     place: "Gemeinschaftsschule Wangen",
     title: "Klassen 1: „Bücherforscher mit den Becherlupen“ – Literaturpädagogik-Projekt",
-    kind: "schule",
   },
   {
     id: "2026-06-29-12",
@@ -140,7 +125,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Gemeinschaftsschule Wangen",
     title: "Klassen 3: „Bücher-Detektive aufgepasst!“- Literaturpädagogik-Projekt",
-    kind: "schule",
   },
   {
     id: "2026-06-27-13",
@@ -150,7 +134,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Stadtbücherei Wagen",
     title: "Treffen des Leseclubs „Die fantastischen Lesewesen“",
-    kind: "lesekreis",
   },
   {
     id: "2026-06-23-14",
@@ -160,7 +143,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Gemeinschaftsschule Wangen",
     title: "Klasse 4: „Book-Casting“ – Literaturpädagogik-Projekt",
-    kind: "schule",
   },
   {
     id: "2026-06-22-15",
@@ -170,7 +152,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Gemeinschaftsschule Wangen",
     title: "Klassen 2: „Ab die Post“ – Literaturpädagogik-Projekt",
-    kind: "schule",
   },
   {
     id: "2026-06-15-16",
@@ -180,7 +161,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringer“ – Philosophieren mit Kindern in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2026-06-14-17",
@@ -190,7 +170,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Hergatz liest „Litera-Tour“ mit dem Oldiebus durch die Gemeinde Hergatz",
     title: "Anmeldung auf der Homepage von „Hergatz liest“",
-    kind: "oeffentlich",
   },
   {
     id: "2026-05-21-18",
@@ -200,7 +179,6 @@ export const events: TermineEvent[] = [
     month: "Mai",
     place: "Grundschule Schomburg",
     title: "„Das kunterbunte Gefühlskarussel“ – Literaturpädagogik-Projekt mit Kindern der 4. Klasse",
-    kind: "schule",
   },
   {
     id: "2026-05-19-19",
@@ -210,7 +188,6 @@ export const events: TermineEvent[] = [
     month: "Mai",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringer“ – Philosophieren mit Kindern in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2026-05-02-20",
@@ -220,7 +197,6 @@ export const events: TermineEvent[] = [
     month: "Mai",
     place: "Evangelisches Gemeindehaus Lindenberg",
     title: "„Live Lyrics Beatles“, „Hergatz liest“ mit dem Duo Twofold",
-    kind: "oeffentlich",
   },
   {
     id: "2026-04-20-21",
@@ -230,7 +206,6 @@ export const events: TermineEvent[] = [
     month: "Apr",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringer“ – Philosophieren mit Kindern in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2026-04-09-22",
@@ -240,7 +215,6 @@ export const events: TermineEvent[] = [
     month: "Apr",
     place: "Private Freundinnengruppe",
     title: "Vorstellung von Frühjahrsneuerscheinungen",
-    kind: "oeffentlich",
   },
   {
     id: "2026-03-26-23",
@@ -250,7 +224,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "„Wohnen Plus“ in Wangen",
     title: "Öffentliche Buchvorstellung: Romane, Krimis und noch viel mehr",
-    kind: "oeffentlich",
   },
   {
     id: "2026-03-24-24",
@@ -260,7 +233,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringer“ – Philosophieren mit Kindern in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2026-03-20-25",
@@ -270,7 +242,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "Leipzig",
     title: "Besuch der Buchmesse 🙂",
-    kind: "fortbildung",
   },
   {
     id: "2026-03-12-26",
@@ -280,7 +251,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "Buchhandlung Netzer in Lindenberg",
     title: "„Morgen sind wir wild und frei“ – Lesung mit Stephanie Schuster zu ihrem neuen Buch",
-    kind: "oeffentlich",
   },
   {
     id: "2026-03-09-27",
@@ -290,7 +260,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "Grundschule Deuchelried",
     title: "„Ab die Post“ – Literaturpädagogik-Projekt zum Thema Briefe schreiben in Klasse 2",
-    kind: "schule",
   },
   {
     id: "2026-03-06-28",
@@ -300,7 +269,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "Begegnungsstätte und Gemeindebücherei Amtzell",
     title: "Internationaler Frauentag – Büchervorstellung zum Thema „Heldinnen“",
-    kind: "oeffentlich",
   },
   {
     id: "2026-03-02-29",
@@ -310,7 +278,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "Institut für soziale Berufe Ravensburg",
     title: "„Geschichtenwoche“ – Workshops für angehende Erzieher*innen",
-    kind: "fortbildung",
   },
   {
     id: "2026-02-21-30",
@@ -320,7 +287,6 @@ export const events: TermineEvent[] = [
     month: "Feb",
     place: "Private Geburtstagsfeier",
     title: "Vorstellung neuer Romane",
-    kind: "oeffentlich",
   },
   {
     id: "2026-02-10-31",
@@ -330,7 +296,6 @@ export const events: TermineEvent[] = [
     month: "Feb",
     place: "Stadtbücherei Wangen, 19.30 Uhr",
     title: "„Seitenweise“- Lesekreis in der Stadtbücherei Wangen, 3. von 4 Treffen",
-    kind: "lesekreis",
   },
   {
     id: "2026-02-10-32",
@@ -340,7 +305,6 @@ export const events: TermineEvent[] = [
     month: "Feb",
     place: "Grundschule Wolfegg",
     title: "„In 90 Minuten mit Büchern um die Welt“ mit den Kindern der 3. Klasse",
-    kind: "schule",
   },
   {
     id: "2026-02-09-33",
@@ -350,7 +314,6 @@ export const events: TermineEvent[] = [
     month: "Feb",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringer“ – Philosophieren mit Kindern in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2026-02-03-34",
@@ -360,7 +323,6 @@ export const events: TermineEvent[] = [
     month: "Feb",
     place: "Grundschule Wolfegg",
     title: "„Geschichten aus dem Krimskramskoffer“ mit den Kindern der 1. Klasse",
-    kind: "schule",
   },
   {
     id: "2026-02-02-35",
@@ -370,7 +332,6 @@ export const events: TermineEvent[] = [
     month: "Feb",
     place: "Grundschule Wolfegg",
     title: "„Die verflixten sieben Geißlein“ – Märchen einmal anders in Klasse 2",
-    kind: "schule",
   },
   {
     id: "2026-01-26-36",
@@ -380,7 +341,6 @@ export const events: TermineEvent[] = [
     month: "Jan",
     place: "Grundschule Schomburg",
     title: "„Book-Voting“ für alle Klassen der Grundschule mit anschließender „Sieger-Ehrung“",
-    kind: "schule",
   },
   {
     id: "2026-01-13-37",
@@ -390,7 +350,6 @@ export const events: TermineEvent[] = [
     month: "Jan",
     place: "Stadtbücherei Wangen, 19.30 Uhr",
     title: "„Seitenweise“- Lesekreis in der Stadtbücherei Wangen, 2. von 4 Treffen",
-    kind: "lesekreis",
   },
   {
     id: "2026-01-12-38",
@@ -400,7 +359,6 @@ export const events: TermineEvent[] = [
     month: "Jan",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringer“ – Philosophieren mit Kindern in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2025-12-08-39",
@@ -410,7 +368,6 @@ export const events: TermineEvent[] = [
     month: "Dez",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringer“ – Philosophieren mit Kindern der 3. Klasse",
-    kind: "schule",
   },
   {
     id: "2025-12-08-40",
@@ -420,7 +377,6 @@ export const events: TermineEvent[] = [
     month: "Dez",
     place: "Grundschule Schomburg",
     title: "„Ein Geschenk für den König“ – Literaturpädagogik-Projekt für die 2. Klasse",
-    kind: "schule",
   },
   {
     id: "2025-12-04-41",
@@ -430,7 +386,6 @@ export const events: TermineEvent[] = [
     month: "Dez",
     place: "Private Freundinnengruppe",
     title: "Vorstellung einiger Herbstneuerscheinungen",
-    kind: "oeffentlich",
   },
   {
     id: "2025-12-02-42",
@@ -440,7 +395,6 @@ export const events: TermineEvent[] = [
     month: "Dez",
     place: "Private Müttergruppe",
     title: "Bücher für Kinder in der 2. Klasse",
-    kind: "schule",
   },
   {
     id: "2025-11-25-43",
@@ -450,7 +404,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "Orange Days Wangen: Internationales Frauenbündnis, Landkreis Ravensburg und Stadtbücherei Wangen",
     title: "„Rolle vorwärst – Rolle rückwarts“ – Bilderbücher zu dem Themen Vielfalt, Toleranz und Gendersensibilität",
-    kind: "oeffentlich",
   },
   {
     id: "2025-11-22-44",
@@ -460,7 +413,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "Stadtbücherei Wagen",
     title: "Treffen des Leseclubs „Die fantastischen Lesewesen“",
-    kind: "lesekreis",
   },
   {
     id: "2025-11-21-45",
@@ -470,7 +422,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "Begegnungsstätte und Gemeindebücherei Amtzell",
     title: "„Schlemmen und Schmökern“",
-    kind: "oeffentlich",
   },
   {
     id: "2025-11-15-46",
@@ -480,7 +431,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "Buchhandlung Netzer in Lindenberg",
     title: "Buchvorstellung mit Marion Motz und mir – neue Romane, Krimis…",
-    kind: "oeffentlich",
   },
   {
     id: "2025-10-23-47",
@@ -490,7 +440,6 @@ export const events: TermineEvent[] = [
     month: "",
     place: "Gemeinde Hergatz",
     title: "„Hergatz liest“ – Lese-Festival mit vielen tollen Aktionen rund ums Lesen",
-    kind: "oeffentlich",
   },
   {
     id: "2025-10-22-48",
@@ -500,7 +449,6 @@ export const events: TermineEvent[] = [
     month: "Okt",
     place: "Frauen unterwegs – St. Christina in Weingarten",
     title: "Buchvorstellung",
-    kind: "oeffentlich",
   },
   {
     id: "2025-10-19-49",
@@ -510,7 +458,6 @@ export const events: TermineEvent[] = [
     month: "Okt",
     place: "Kinder- und Jugendliteraturtage Wangen",
     title: "„Mini-Buchmesse in der Stadtbücherei“ Jugendleseclub „Die fantastischen Lesewesen“ mit Unterstützung von der Kulturgemeinde Wangen",
-    kind: "lesekreis",
   },
   {
     id: "2025-10-15-50",
@@ -520,7 +467,6 @@ export const events: TermineEvent[] = [
     month: "Okt",
     place: "Frankfurt am Main",
     title: "Buchmesse Frankfurt mit dem Gastland Philippinen",
-    kind: "fortbildung",
   },
   {
     id: "2025-09-30-51",
@@ -530,7 +476,6 @@ export const events: TermineEvent[] = [
     month: "Sep",
     place: "Begegnungsstätte und Gemeindebücherei Amtzell",
     title: "„Literarischer Spaziergang im Herbst“",
-    kind: "oeffentlich",
   },
   {
     id: "2025-08-08-52",
@@ -540,7 +485,6 @@ export const events: TermineEvent[] = [
     month: "Aug",
     place: "Kulturnacht in Wangen",
     title: "„Glücksbooks“ – 'mal eine etwas andere Buchvorstellung! Der Jugendleseclub „Die fantastischen Lesewesen“ präsentieren auf kurzweilige Art ihre Lieblingsbücher",
-    kind: "lesekreis",
   },
   {
     id: "2025-07-29-53",
@@ -550,7 +494,6 @@ export const events: TermineEvent[] = [
     month: "Jul",
     place: "Stadtgarten an der Argen",
     title: "„Erlesene Orte und wertvoll“ Karin Berhalter und ich stellen jeweils ein Lieblingsbuch vor",
-    kind: "oeffentlich",
   },
   {
     id: "2025-07-19-54",
@@ -560,7 +503,6 @@ export const events: TermineEvent[] = [
     month: "Jul",
     place: "Stadtbücherei Wangen",
     title: "„Fantastische Lesewesen“ Treffen des Jugendleseclubs",
-    kind: "lesekreis",
   },
   {
     id: "2025-07-18-55",
@@ -570,7 +512,6 @@ export const events: TermineEvent[] = [
     month: "Jul",
     place: "Institut für soziale Berufe in Ravensburg",
     title: "„Gendersensible Bilderbücher“ Vorstellung neuer Bilderbücher",
-    kind: "fortbildung",
   },
   {
     id: "2025-07-15-56",
@@ -580,7 +521,6 @@ export const events: TermineEvent[] = [
     month: "Jul",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringer“ in Klasse 3, mit Rigo und Rosa (Katrin Schärer und Lorenz Pauli) philosophieren",
-    kind: "schule",
   },
   {
     id: "2025-06-29-57",
@@ -590,7 +530,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Grundschule Lindenberg Zirkus-Projekt",
     title: "„Live Lyrics“ „Hergatz liest“ mit dem Duo Twofold",
-    kind: "schule",
   },
   {
     id: "2025-06-19-58",
@@ -600,7 +539,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Gemeinschaftsschule Wangen",
     title: "Verschieden Literaturpädagogik-Projekte für alle Grundschulklassen",
-    kind: "schule",
   },
   {
     id: "2025-04-17-59",
@@ -610,7 +548,6 @@ export const events: TermineEvent[] = [
     month: "Apr",
     place: "Privat",
     title: "Buchvorstellung: Neue Romane",
-    kind: "oeffentlich",
   },
   {
     id: "2025-04-09-60",
@@ -620,7 +557,6 @@ export const events: TermineEvent[] = [
     month: "Apr",
     place: "„Wohnen Plus“ in Wangen",
     title: "Öffentliche Buchvorstellung: Romane, Krimis und noch viel mehr",
-    kind: "oeffentlich",
   },
   {
     id: "2025-04-04-61",
@@ -630,7 +566,6 @@ export const events: TermineEvent[] = [
     month: "Apr",
     place: "Gemeindebücherei Opfenbach",
     title: "Lange Nacht der Büchereien: Neue Romane und Krimis",
-    kind: "oeffentlich",
   },
   {
     id: "2025-04-01-62",
@@ -640,7 +575,6 @@ export const events: TermineEvent[] = [
     month: "Apr",
     place: "Bildungszentrum St. KOnrad, Weingarten",
     title: "Literaturpädagogik Projekt „Das kunterbunte Gefühlskarussell“ für alle 4. Klassen",
-    kind: "schule",
   },
   {
     id: "2025-03-27-63",
@@ -650,7 +584,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "Buchmesse Leipzig",
     title: "Bücher, Bücher, Bücher!",
-    kind: "fortbildung",
   },
   {
     id: "2025-03-17-64",
@@ -660,7 +593,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "Grundschule Leupolz",
     title: "Literaturpädagogik-Projekte für alle 4 Klassen",
-    kind: "schule",
   },
   {
     id: "2025-02-17-65",
@@ -670,7 +602,6 @@ export const events: TermineEvent[] = [
     month: "Feb",
     place: "Institut für soziale Berufe in Ravensburg",
     title: "Diverse Workshops für Erzieher:innen",
-    kind: "fortbildung",
   },
   {
     id: "2025-02-11-66",
@@ -680,7 +611,6 @@ export const events: TermineEvent[] = [
     month: "Feb",
     place: "Stadtbücherei Wangen, 19.30 Uhr",
     title: "Pop-up Lesekreis, 4. von 4 Treffen",
-    kind: "lesekreis",
   },
   {
     id: "2025-02-11-67",
@@ -690,7 +620,6 @@ export const events: TermineEvent[] = [
     month: "Feb",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringen mit Rigo und Rosa“ in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2025-02-10-68",
@@ -700,7 +629,6 @@ export const events: TermineEvent[] = [
     month: "Feb",
     place: "Bergerhöhe Grundschule Wangen",
     title: "Lese-Projekt mit der Internationalen Vorbereitungsklasse",
-    kind: "schule",
   },
   {
     id: "2025-02-07-69",
@@ -710,7 +638,6 @@ export const events: TermineEvent[] = [
     month: "Feb",
     place: "Privat",
     title: "Buchvorstellung: Romane mit starken Frauen",
-    kind: "oeffentlich",
   },
   {
     id: "2025-02-03-70",
@@ -720,7 +647,6 @@ export const events: TermineEvent[] = [
     month: "Feb",
     place: "Grundschule Deuchelried/Wangen",
     title: "„Bücher aus dem Krimskramskoffer“ in Klasse 1",
-    kind: "schule",
   },
   {
     id: "2025-02-03-71",
@@ -730,7 +656,6 @@ export const events: TermineEvent[] = [
     month: "Feb",
     place: "Bergerhöhe Grundschule Wangen",
     title: "Lese-Projekt mit der Internationalen Vorbereitungsklasse",
-    kind: "schule",
   },
   {
     id: "2025-02-01-72",
@@ -740,7 +665,6 @@ export const events: TermineEvent[] = [
     month: "Feb",
     place: "Stadtbücherei Wangen",
     title: "„Die fantastischen Lesewesen“ Treffen",
-    kind: "lesekreis",
   },
   {
     id: "2025-01-30-73",
@@ -750,7 +674,6 @@ export const events: TermineEvent[] = [
     month: "Jan",
     place: "Begegnungsstätte Amtzell und Öff. Bücherei Amtzell",
     title: "Buchvorstellung „Wein-Lese(n)“",
-    kind: "oeffentlich",
   },
   {
     id: "2025-01-27-74",
@@ -760,7 +683,6 @@ export const events: TermineEvent[] = [
     month: "Jan",
     place: "Bergerhöhe Grundschule Wangen",
     title: "Lese-Projekt mit der Internationalen Vorbereitungsklasse",
-    kind: "schule",
   },
   {
     id: "2025-01-14-75",
@@ -770,7 +692,6 @@ export const events: TermineEvent[] = [
     month: "Jan",
     place: "Stadtbücherei Wangen, 19.30 Uhr",
     title: "Pop-up Lesekreis, 3. von 4 Treffen",
-    kind: "lesekreis",
   },
   {
     id: "2025-01-14-76",
@@ -780,7 +701,6 @@ export const events: TermineEvent[] = [
     month: "Jan",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringen mit Rigo und Rosa“ in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2024-12-03-77",
@@ -790,7 +710,6 @@ export const events: TermineEvent[] = [
     month: "Dez",
     place: "„Orange Days“ Stadtbücherei Ravensburg, 19.30 Uhr",
     title: "„Rolle vorwärts, Rolle rückwärts – Geschlechterrollen in Bilderbüchern, Büchervorstellung, initiiert vom Soroptimist Club Ravensburg“",
-    kind: "oeffentlich",
   },
   {
     id: "2024-11-20-78",
@@ -800,7 +719,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "Begegnungsstätte und Gemeindebücherei Amtzell, 20.00 Uhr",
     title: "„Schmökern und Schlemmen“- ein Abend mit Fingerfood und passenden Textstellen aus Romanen, Krimis… Anmeldung bitte bei der Begegnungsstätte Amtzell",
-    kind: "oeffentlich",
   },
   {
     id: "2024-11-19-79",
@@ -810,7 +728,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "Stadtbücherei Wangen, 19.30 Uhr",
     title: "Pop-up Lesekreis, 2. von 4 Treffen",
-    kind: "lesekreis",
   },
   {
     id: "2024-11-16-80",
@@ -820,7 +737,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "Literarisch-kulinarische Lesung im Gasthaus Tanne in Wohmbrechts, 19.00 Uhr",
     title: "Anmeldung bitte auf der Homepage von „Hergatz liest“",
-    kind: "oeffentlich",
   },
   {
     id: "2024-11-09-81",
@@ -830,7 +746,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "Staudengärtnerei Illertissen, 16.00 – 18.00 Uhr",
     title: "„Gartenfreunde lesen in den Herbst“, „Hergatz liest gestaltet einen Nachmittag mit lustigen, berührenden, informativen Texten rund um den Garten.\nAnmeldung bitte unter info@gaissmayer.de“",
-    kind: "oeffentlich",
   },
   {
     id: "2024-11-07-82",
@@ -840,7 +755,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "„Wohnen Plus“ in Wangen",
     title: "Öffentliche Buchvorstellung: Romane, Krimis und noch viel mehr",
-    kind: "oeffentlich",
   },
   {
     id: "2024-10-17-83",
@@ -850,7 +764,6 @@ export const events: TermineEvent[] = [
     month: "Okt",
     place: "Privat",
     title: "Die Frankfurter Buchmesse lockt! Buchvorstellung neuer Romane und Krimis",
-    kind: "fortbildung",
   },
   {
     id: "2024-10-15-84",
@@ -860,7 +773,6 @@ export const events: TermineEvent[] = [
     month: "Okt",
     place: "Stadtbücherei Wangen, 19.30 Uhr",
     title: "Pop-up Lesekreis, 1. von 4 Treffen",
-    kind: "lesekreis",
   },
   {
     id: "2024-10-09-85",
@@ -870,7 +782,6 @@ export const events: TermineEvent[] = [
     month: "Okt",
     place: "Weingarten, Gemeindehaus St. Maria, 19.00 Uhr",
     title: "„Mütter und Töchter“ – viele Romane beschäftigen sich mit diesem Thema, ich stelle einige von ihnen vor",
-    kind: "oeffentlich",
   },
   {
     id: "2024-09-26-86",
@@ -880,7 +791,6 @@ export const events: TermineEvent[] = [
     month: "Sep",
     place: "Buchhandlung Netzer in Lindenberg, 19.30 Uhr",
     title: "Buchvorstellung zum Thema Demenz im Rahmen der „Woche der Demenz“",
-    kind: "oeffentlich",
   },
   {
     id: "2024-09-24-87",
@@ -890,7 +800,6 @@ export const events: TermineEvent[] = [
     month: "Sep",
     place: "Landesgartenschau Wangen, 19.30 Uhr",
     title: "Lesung mit dem Schweizer Autor Patrick Tschan aus seinem Roman „Schmelzwasser“",
-    kind: "oeffentlich",
   },
   {
     id: "2024-09-17-88",
@@ -900,7 +809,6 @@ export const events: TermineEvent[] = [
     month: "Sep",
     place: "Hergatz liest auf der Landesgartenschau Wangen, 17.00Uhr",
     title: "„Live Lyrics zum Thema Wasser“ mit dem Duo Twofold, Elke Zimmermann und ich lesen die deutschen Texte zu den Songs vom Duo Twofold",
-    kind: "oeffentlich",
   },
   {
     id: "2024-09-10-89",
@@ -910,7 +818,6 @@ export const events: TermineEvent[] = [
     month: "Sep",
     place: "Hergatz liest auf der Landesgartenschau Wangen, Treffpunkt: Drumlin, 17.00 Uhr",
     title: "„Lyrics to go“ – lassen Sie sich Ihr Gedicht vortragen. Dauer: Ca. 1 Stunde",
-    kind: "oeffentlich",
   },
   {
     id: "2024-09-10-90",
@@ -920,7 +827,6 @@ export const events: TermineEvent[] = [
     month: "Sep",
     place: "Hergatz liest auf der Landesgartenschau Wangen, Treffpunkt: Drumlin, 15.30 Uhr",
     title: "„Bücher-Spaziergang mit Kindern von 6 – 9 Jahren über das Landesgartenschau-Gelände. Dauer: Ca. 1 Stunde“",
-    kind: "oeffentlich",
   },
   {
     id: "2024-08-27-91",
@@ -930,7 +836,6 @@ export const events: TermineEvent[] = [
     month: "Aug",
     place: "Hergatz liest auf der Landesgartenschau Wangen, Treffpunkt: Drumlin, 17.00 Uhr",
     title: "„Glücksbooks- eine etwas andere, vor allem kurzweilige Buchvorstellung“",
-    kind: "oeffentlich",
   },
   {
     id: "2024-08-27-92",
@@ -940,7 +845,6 @@ export const events: TermineEvent[] = [
     month: "Aug",
     place: "Hergatz liest auf der Landesgartenschau Wangen, Treffpunkt: Drumlin, 15.30 Uhr",
     title: "„Bücher-Spaziergang mit Kindern von 6 – 9 Jahren über das Landesgartenschau-Gelände. Dauer: Ca. 1 Stunde“",
-    kind: "oeffentlich",
   },
   {
     id: "2024-08-13-93",
@@ -950,7 +854,6 @@ export const events: TermineEvent[] = [
     month: "Aug",
     place: "Hergatz liest auf der Landesgartenschau Wangen, Treffpunkt: Drumlin, 17.00 Uhr",
     title: "„Bücher, Blüten, Bäume“ – ein Spaziergang über das Landesgartenschau-Gelände mit Prosa, Poesie und Praxistipps. Dauer: Ca. 1,5 Stunde",
-    kind: "oeffentlich",
   },
   {
     id: "2024-08-13-94",
@@ -960,7 +863,6 @@ export const events: TermineEvent[] = [
     month: "Aug",
     place: "Hergatz liest auf der Landesgartenschau Wangen, Treffpunkt: Drumlin, 15.30 Uhr",
     title: "„Bücher-Spaziergang mit Kindern von 6 – 9 Jahren über das Landesgartenschau-Gelände. Dauer: Ca. 1 Stunde“",
-    kind: "oeffentlich",
   },
   {
     id: "2024-08-06-95",
@@ -970,7 +872,6 @@ export const events: TermineEvent[] = [
     month: "Aug",
     place: "Hergatz liest auf der Landesgartenschau Wangen, Treffpunkt: Drumlin, 15.30 Uhr",
     title: "„Bücher-Spaziergang mit Kindern von 6 – 9 Jahren über das Landesgartenschau-Gelände. Dauer: Ca. 1 Stunde“",
-    kind: "oeffentlich",
   },
   {
     id: "2024-07-16-96",
@@ -980,7 +881,6 @@ export const events: TermineEvent[] = [
     month: "Jul",
     place: "Landesgartenschau Wangen, Treffpunkt: Drumlin, 15.30 Uhr",
     title: "„Bücherbinden mit Stöckchen“, Projekt für Kinder Zwischen 6 und 9 Jahren. Dauer: Ca. 1 Stunde",
-    kind: "oeffentlich",
   },
   {
     id: "2024-07-09-97",
@@ -990,7 +890,6 @@ export const events: TermineEvent[] = [
     month: "Jul",
     place: "Hergatz liest auf der Landesgartenschau Wangen, Treffpunkt: Drumlin, 15.30 Uhr",
     title: "„Bücher-Spaziergang mit Kindern von 6 – 9 Jahren über das Landesgartenschau-Gelände. Dauer: Ca. 1 Stunde“",
-    kind: "oeffentlich",
   },
   {
     id: "2024-06-25-98",
@@ -1000,7 +899,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Gemeinschaftsschule Wangen",
     title: "„Buchstaben-Basar“ in den 1. Klassen",
-    kind: "schule",
   },
   {
     id: "2024-06-24-99",
@@ -1010,7 +908,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Gemeinschaftsschule Wangen",
     title: "„Irgendwo ist immer Süden“ in den 4. Klassen",
-    kind: "schule",
   },
   {
     id: "2024-06-18-100",
@@ -1020,7 +917,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Hergatz liest auf der Landesgartenschau Wangen, Treffpunkt: Drumlin, 15.30 Uhr",
     title: "„Bücher-Spaziergang mit Kindern von 6 – 9 Jahren über das Landesgartenschau-Gelände. Dauer: Ca. 1 Stunde“",
-    kind: "oeffentlich",
   },
   {
     id: "2024-06-18-101",
@@ -1030,7 +926,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Gemeinschaftsschule Wangen",
     title: "„Bücherdetektive aufgepasst!“ in den 3. Klassen",
-    kind: "schule",
   },
   {
     id: "2024-06-17-102",
@@ -1040,7 +935,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Gemeinschaftsschule Wangen",
     title: "„Märchen einmal anders“ in 2. Klasse",
-    kind: "schule",
   },
   {
     id: "2024-06-10-103",
@@ -1050,7 +944,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Werkrealschule und Grundschule Niederwangen",
     title: "„Irgendwo ist immer Süden“ für die 4. Klasse",
-    kind: "schule",
   },
   {
     id: "2024-06-10-104",
@@ -1060,7 +953,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Grundschule Bergerhöhe",
     title: "Literaturpädagogik Projekt",
-    kind: "schule",
   },
   {
     id: "2024-06-04-105",
@@ -1070,7 +962,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Grundschule Bergerhöhe",
     title: "Literaturpädagogik Projekte",
-    kind: "schule",
   },
   {
     id: "2024-06-03-106",
@@ -1080,7 +971,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Grundschule Bergerhöhe",
     title: "Literaturpädagogik Projekte",
-    kind: "schule",
   },
   {
     id: "2024-05-14-107",
@@ -1090,7 +980,6 @@ export const events: TermineEvent[] = [
     month: "Mai",
     place: "Grundschule Bergerhöhe",
     title: "Literaturpädagogik Projekte",
-    kind: "schule",
   },
   {
     id: "2024-05-13-108",
@@ -1100,7 +989,6 @@ export const events: TermineEvent[] = [
     month: "Mai",
     place: "Grundschule Bergerhöhe",
     title: "Literaturpädagogik Projekte",
-    kind: "schule",
   },
   {
     id: "2024-05-07-109",
@@ -1110,7 +998,6 @@ export const events: TermineEvent[] = [
     month: "Mai",
     place: "Hergatz liest auf der Landesgartenschau Wangen, Treffpunkt: Drumlin, ab 17.00 Uhr",
     title: "„Lyrik to go“, lassen Sie sich Ihr Gedicht vortragen!",
-    kind: "oeffentlich",
   },
   {
     id: "2024-05-07-110",
@@ -1120,7 +1007,6 @@ export const events: TermineEvent[] = [
     month: "Mai",
     place: "Hergatz liest auf der Landesgartenschau Wangen, Treffpunkt: Drumlin, 15.30 Uhr",
     title: "„Bücher-Spaziergang mit Kindern von 6 – 9 Jahren über das Landesgartenschau-Gelände. Dauer: Ca. 1 Stunde“",
-    kind: "oeffentlich",
   },
   {
     id: "2024-04-29-111",
@@ -1130,7 +1016,6 @@ export const events: TermineEvent[] = [
     month: "Apr",
     place: "Grundschule Schomburg",
     title: "„Das bunte Gefühlskarussel““ in Klasse 4",
-    kind: "schule",
   },
   {
     id: "2024-04-26-112",
@@ -1140,7 +1025,6 @@ export const events: TermineEvent[] = [
     month: "Apr",
     place: "Landesgartenschau Wangen",
     title: "Eröffnung! „Hergatz liest“ beteiligt sich mit mehreren Aktionen und es finden auch Literaturpädagogik Projekte statt.",
-    kind: "schule",
   },
   {
     id: "2024-04-09-113",
@@ -1150,7 +1034,6 @@ export const events: TermineEvent[] = [
     month: "Apr",
     place: "Martinstorschule Wangen",
     title: "„Bücherforscher mit den Becherlupen“",
-    kind: "schule",
   },
   {
     id: "2023-03-20-114",
@@ -1160,7 +1043,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "Wohnen Plus in Wangen",
     title: "Buchvorstellung: Romane, Krimis und noch viel mehr",
-    kind: "oeffentlich",
   },
   {
     id: "2024-03-18-115",
@@ -1170,7 +1052,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "Grundschule Deuchelried",
     title: "1,2, oder 3 – welches Buch versteckt sich im Überraschungsei?“",
-    kind: "schule",
   },
   {
     id: "2024-03-18-116",
@@ -1180,7 +1061,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "Martinstorschule Wangen",
     title: "„Buchstaben-Basar“",
-    kind: "schule",
   },
   {
     id: "2024-03-14-117",
@@ -1190,7 +1070,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "Private Buchvorstellung",
     title: "Neue Romane und Krimis",
-    kind: "oeffentlich",
   },
   {
     id: "2024-03-26-118",
@@ -1200,7 +1079,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "Martinstorschule Wangen",
     title: "„Buchstaben-Basar“ und „Bücherdetektive, aufgepasst!“",
-    kind: "schule",
   },
   {
     id: "2024-02-26-119",
@@ -1210,7 +1088,6 @@ export const events: TermineEvent[] = [
     month: "Feb",
     place: "Institut für soziale Berufe in Ravensburg",
     title: "Diverse Workshops für Erzieher:innen",
-    kind: "fortbildung",
   },
   {
     id: "2024-02-06-120",
@@ -1220,7 +1097,6 @@ export const events: TermineEvent[] = [
     month: "Feb",
     place: "Stadtbücherei Wangen",
     title: "„Pop-up Lesekreis „Fabian“ von E. Kästner“",
-    kind: "lesekreis",
   },
   {
     id: "2024-02-05-121",
@@ -1230,7 +1106,6 @@ export const events: TermineEvent[] = [
     month: "Feb",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringen mit Rigo und Rosa“ in Klasse 3 und Projekt „Märchen einmal anders“ in Klasse 2",
-    kind: "schule",
   },
   {
     id: "2024-01-15-122",
@@ -1240,7 +1115,6 @@ export const events: TermineEvent[] = [
     month: "Jan",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringen mit Rigo und Rosa“ in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2024-01-09-123",
@@ -1250,7 +1124,6 @@ export const events: TermineEvent[] = [
     month: "Jan",
     place: "Stadtbücherei Wangen",
     title: "„Pop-up Lesekreis „Übertretung“ von L. Kennedy“",
-    kind: "lesekreis",
   },
   {
     id: "2023-12-11-124",
@@ -1260,7 +1133,6 @@ export const events: TermineEvent[] = [
     month: "Dez",
     place: "Grundschule Schomburg",
     title: "„Ein Geschenk für den König“- Kamishibai in Klasse 2",
-    kind: "schule",
   },
   {
     id: "2023-12-11-125",
@@ -1270,7 +1142,6 @@ export const events: TermineEvent[] = [
     month: "Dez",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringen mit Rigo und Rosa“ in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2023-11-27-126",
@@ -1280,7 +1151,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "Grundschule Deuchelried",
     title: "„Ein buntes Gefühlskarussel““ mit der Klasse 4",
-    kind: "schule",
   },
   {
     id: "2023-11-23-127",
@@ -1290,7 +1160,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "Begegnungsstätte Amtzell und Öff. Bücherei Amtzell",
     title: "„Literarischer Abend“ – Neues von der Buchmesse Frankfurt und vor allem: Bücher, Bücher, Bücher!",
-    kind: "fortbildung",
   },
   {
     id: "2023-11-21-128",
@@ -1300,7 +1169,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "Grundschule Deuchelried",
     title: "„Ab die Post““ in den Klassen 2a und „Bücherdetektive aufgepasst“ in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2023-11-20-129",
@@ -1310,7 +1178,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "Grundschule Deuchelried",
     title: "„Bücherforscher mit den Becherlupen“ in den Klassen 1a und 1b",
-    kind: "schule",
   },
   {
     id: "2023-11-19-130",
@@ -1320,7 +1187,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "Wohnen plus",
     title: "„Ein Büchernachmittag für groß und klein“ in gemütlicher Atmosphäre, Eintrittskarten im „Käse-Himmel“ in Wangen bei Christine Bretzel",
-    kind: "oeffentlich",
   },
   {
     id: "2023-11-14-131",
@@ -1330,7 +1196,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "Grund- und Werkrealschule Niederwangen",
     title: "„Bücherdetektive aufgepasst“ in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2023-11-13-132",
@@ -1340,7 +1205,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringen mit Rigo und Rosa“ in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2023-11-11-133",
@@ -1350,7 +1214,6 @@ export const events: TermineEvent[] = [
     month: "Nov",
     place: "Stadtbücherei Wangen",
     title: "„Treffen der „Fantastischen Lesewesen““",
-    kind: "lesekreis",
   },
   {
     id: "2023-10-23-134",
@@ -1360,7 +1223,6 @@ export const events: TermineEvent[] = [
     month: "Okt",
     place: "Grundschule Im Ebnet",
     title: "„Bücherforscher mit der Becherlupe“ für die Klassen 1a und 1b mit Bastelaktion",
-    kind: "schule",
   },
   {
     id: "2023-10-19-135",
@@ -1370,7 +1232,6 @@ export const events: TermineEvent[] = [
     month: "Okt",
     place: "4. Wangener Frauensalon",
     title: "„Frauen in der Kommunalpolitik“ mit Kreis- und Stadträtin Doris Zodel",
-    kind: "oeffentlich",
   },
   {
     id: "2023-10-19-136",
@@ -1380,7 +1241,6 @@ export const events: TermineEvent[] = [
     month: "Okt",
     place: "Grundschule Im Ebnet",
     title: "„Bücherdetektive aufgepasst“, eine etwas andere Lesemotivation für die Klassen 3a und 3b mit Bastelaktion",
-    kind: "schule",
   },
   {
     id: "2023-10-16-137",
@@ -1390,7 +1250,6 @@ export const events: TermineEvent[] = [
     month: "Okt",
     place: "Grundschule Im Ebnet",
     title: "„Der Besuch“,Kamishibai für die Klassen 2a und 2b mit Bastelaktion",
-    kind: "schule",
   },
   {
     id: "2023-10-12-138",
@@ -1400,7 +1259,6 @@ export const events: TermineEvent[] = [
     month: "Okt",
     place: "Kinderstiftung Ravensburg",
     title: "„Starke Bücher – starke Kinder“, Buchvorstellung für Lesepaten",
-    kind: "fortbildung",
   },
   {
     id: "2023-10-10-139",
@@ -1410,7 +1268,6 @@ export const events: TermineEvent[] = [
     month: "Okt",
     place: "Gemeindehaus St. Maria in Weingarten",
     title: "„Heldinnen“ – Vorstellen verschiedener Bücher zum Thema",
-    kind: "oeffentlich",
   },
   {
     id: "2023-10-09-140",
@@ -1420,7 +1277,6 @@ export const events: TermineEvent[] = [
     month: "Okt",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringen mit Rigo und Rosa“ in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2023-10-05-141",
@@ -1430,7 +1286,6 @@ export const events: TermineEvent[] = [
     month: "Okt",
     place: "Grund- und Werkrealschule Niederwangen",
     title: "„Ritter-Tag“: Bücherbinden mit Stöckchen in den Klassen 1 und 2",
-    kind: "schule",
   },
   {
     id: "2023-08-04-142",
@@ -1440,7 +1295,6 @@ export const events: TermineEvent[] = [
     month: "Aug",
     place: "Stadtbücherei Wangen",
     title: "Kulturnacht Wangen: „Glücksbooks“ mit dem Leseclub „Die fantastischen Lesewesen“",
-    kind: "lesekreis",
   },
   {
     id: "2023-07-24-143",
@@ -1450,7 +1304,6 @@ export const events: TermineEvent[] = [
     month: "Jul",
     place: "Realschule Wangen",
     title: "„Book-Casting“ in den Klassen 7",
-    kind: "schule",
   },
   {
     id: "2023-07-20-144",
@@ -1460,7 +1313,6 @@ export const events: TermineEvent[] = [
     month: "Jul",
     place: "Realschule Wangen",
     title: "„Book-Casting“ in den Klassen 7",
-    kind: "schule",
   },
   {
     id: "2023-07-17-145",
@@ -1470,7 +1322,6 @@ export const events: TermineEvent[] = [
     month: "Jul",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringer“ mit Rigo und Rosa in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2023-07-08-146",
@@ -1480,7 +1331,6 @@ export const events: TermineEvent[] = [
     month: "Jul",
     place: "Stadtbücherei Wangen",
     title: "„Die fantastischen Lesewesen“ Treffen",
-    kind: "lesekreis",
   },
   {
     id: "2023-07-04-147",
@@ -1490,7 +1340,6 @@ export const events: TermineEvent[] = [
     month: "Jul",
     place: "Grundschule Neuravensburg",
     title: "Bücherprojekte für alle 4 Klassen",
-    kind: "schule",
   },
   {
     id: "2023-06-27-148",
@@ -1500,7 +1349,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Grundschule Waltershofen",
     title: "Abschlussprojekt des Bücherjahres",
-    kind: "schule",
   },
   {
     id: "2023-06-22-149",
@@ -1510,7 +1358,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Gemeinschaftsschule Wangen",
     title: "„Ab die Post“ Projekt in den Klassen 2",
-    kind: "schule",
   },
   {
     id: "2023-06-20-150",
@@ -1520,7 +1367,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Gemeinschaftsschule Wangen",
     title: "„Streit über dem Kanal“ Projekt in den Klassen 3",
-    kind: "schule",
   },
   {
     id: "2023-06-19-151",
@@ -1530,7 +1376,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Gemeinschaftsschule Wangen",
     title: "„Bücherforscher mit der Becherlupe“ Projekt in Klasse 1",
-    kind: "schule",
   },
   {
     id: "2023-06-19-152",
@@ -1540,7 +1385,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringer“mit Rigo und Rosa in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2023-06-17-153",
@@ -1550,7 +1394,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Stadtbücherei Wangen",
     title: "„Die fantastischen Lesewesen“ Treffen",
-    kind: "lesekreis",
   },
   {
     id: "2023-06-15-154",
@@ -1560,7 +1403,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "Gemeinschaftsschule Wangen",
     title: "„Antarktis“ Literaturprojekt in den Klassen 4",
-    kind: "schule",
   },
   {
     id: "2023-06-13-155",
@@ -1570,7 +1412,6 @@ export const events: TermineEvent[] = [
     month: "Jun",
     place: "AKJ München",
     title: "„Preisverdächtig“ Seminar Treffen",
-    kind: "fortbildung",
   },
   {
     id: "2023-05-11-156",
@@ -1580,7 +1421,6 @@ export const events: TermineEvent[] = [
     month: "Mai",
     place: "Wohnen Plus in Wangen",
     title: "Neuheiten von der Leipziger Buchmesse – Romane, Krimis und noch viel mehr",
-    kind: "fortbildung",
   },
   {
     id: "2023-05-08-157",
@@ -1590,7 +1430,6 @@ export const events: TermineEvent[] = [
     month: "Mai",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringer“ mit Rigo und Rosa in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2023-05-06-158",
@@ -1600,7 +1439,6 @@ export const events: TermineEvent[] = [
     month: "Mai",
     place: "Stadtbücherei Wangen",
     title: "„Die fantastischen Lesewesen“ Treffen",
-    kind: "lesekreis",
   },
   {
     id: "2023-05-02-159",
@@ -1610,7 +1448,6 @@ export const events: TermineEvent[] = [
     month: "Mai",
     place: "Stadtbücherei Wangen",
     title: "„Pop-up Lesekreis“ 3. Abend: Ralf Rothmann: „Die Nacht unterm Schnee“",
-    kind: "lesekreis",
   },
   {
     id: "2023-05-02-160",
@@ -1620,7 +1457,6 @@ export const events: TermineEvent[] = [
     month: "Mai",
     place: "Amtzell, Öffentliche Bücherei und Begegnungsstätte",
     title: "„Erlesene Orte“ – ein literarischer Spaziergang durch Amtzell",
-    kind: "oeffentlich",
   },
   {
     id: "2023-04-28-161",
@@ -1630,7 +1466,6 @@ export const events: TermineEvent[] = [
     month: "Apr",
     place: "Leipzig",
     title: "Buchmesse! Endlich mal wieder!!!",
-    kind: "fortbildung",
   },
   {
     id: "2023-04-01-162",
@@ -1640,7 +1475,6 @@ export const events: TermineEvent[] = [
     month: "",
     place: "Buchhandlung Anna Rahm in Ravensburg",
     title: "Welttag des Buches 2023, Aktionen in den Grundschulen und in der Buchhandlung",
-    kind: "schule",
   },
   {
     id: "2023-04-18-163",
@@ -1650,7 +1484,6 @@ export const events: TermineEvent[] = [
     month: "Apr",
     place: "Grundschule Waltershofen",
     title: "Literaturprojekte mit den Klassen 3 und 4",
-    kind: "schule",
   },
   {
     id: "2023-04-04-164",
@@ -1660,7 +1493,6 @@ export const events: TermineEvent[] = [
     month: "Apr",
     place: "Stadtbücherei Wangen",
     title: "„Pop-up Lesekreis“ 2. Abend: Fatma Aydemir: „Dschinns“",
-    kind: "lesekreis",
   },
   {
     id: "2023-04-03-165",
@@ -1670,7 +1502,6 @@ export const events: TermineEvent[] = [
     month: "Apr",
     place: "Grundschule Wohmbrechts",
     title: "„Gedankenspringer“ mit Rigo und Rosa in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2023-03-30-166",
@@ -1680,7 +1511,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "Privat",
     title: "Sinnlichkeit in der Literatur",
-    kind: "oeffentlich",
   },
   {
     id: "2023-03-27-167",
@@ -1690,7 +1520,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "Grundschule Wohmbrechts",
     title: "Literaturprojekte mit allen 4 Klassen",
-    kind: "schule",
   },
   {
     id: "2023-03-15-168",
@@ -1700,7 +1529,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "Schnitzerhaus Wangen",
     title: "Frauensalon „Lebenslinien“ mit Dr. Stephanie Baldauf",
-    kind: "oeffentlich",
   },
   {
     id: "2023-03-13-169",
@@ -1710,7 +1538,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "Grundschule Schomburg",
     title: "„Gedankenspringer“ mit Rigo und Rosa in Klasse 3",
-    kind: "schule",
   },
   {
     id: "2023-03-07-170",
@@ -1720,7 +1547,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "Stadtbücherei Wangen",
     title: "„Pop-up Lesekreis“ 1. Treffen,: Vorstellung von 8 >Titeln, von denen zwei an den weiteren Abenden in der Gruppe besprochen werden",
-    kind: "lesekreis",
   },
   {
     id: "2023-03-04-171",
@@ -1730,7 +1556,6 @@ export const events: TermineEvent[] = [
     month: "Mär",
     place: "Stadtbücherei Wangen",
     title: "„Die fantastischen Lesewesen“ Treffen",
-    kind: "lesekreis",
   },
   {
     id: "2023-02-23-172",
@@ -1740,6 +1565,5 @@ export const events: TermineEvent[] = [
     month: "Feb",
     place: "Stiftung Kinderchancen Allgäu in Isny",
     title: "Fortbildung für Lesepaten",
-    kind: "fortbildung",
   },
 ];

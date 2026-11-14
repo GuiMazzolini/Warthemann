@@ -1,18 +1,10 @@
 import Link from 'next/link';
-import { Caveat } from 'next/font/google';
 import { groups } from './groups';
 import { OfferPhotos } from './OfferPhotos';
 
-const caveat = Caveat({
-  subsets: ['latin'],
-  variable: '--font-caveat',
-});
-
 export default function Angebote() {
   return (
-      <main
-        className={`${caveat.variable} relative z-10 mx-auto w-full max-w-6xl px-6 py-16 text-center`}
-      >
+      <main className="relative z-10 mx-auto w-full max-w-6xl px-6 py-16 text-center">
         <h1 className="font-serif text-4xl">Angebote</h1>
         <nav className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm justify-center">
           {groups.map((group) => (
@@ -33,14 +25,14 @@ export default function Angebote() {
                 className="relative -mx-6 scroll-mt-8 bg-card lg:mx-0"
               >
                 <div className="px-6 py-12 text-stone-900 sm:px-10 lg:px-12 lg:py-16">
-                  <h2 className="mx-auto w-fit border-b border-[#d2a55e] pb-2 text-center font-serif text-2xl">
+                  <h2 className="mx-auto w-fit border-b border-[#8a4510] pb-2 text-center font-serif text-2xl">
                     {group.title}
                   </h2>
                   <div className="mt-10 flex flex-col gap-10 lg:grid lg:grid-cols-2 lg:items-stretch">
                     <ul className="min-w-0 space-y-8 text-center lg:flex lg:flex-col lg:justify-center lg:text-left">
                       {group.offers.map((offer) => (
                         <li key={offer.title}>
-                          <h3 className="mx-auto w-fit border-b border-[#c4a574] pb-1 font-serif text-lg lg:mx-0">
+                          <h3 className="mx-auto w-fit border-b border-[#8a4510] pb-1 font-serif text-lg lg:mx-0">
                             {offer.title}
                           </h3>
                           {offer.line ? (

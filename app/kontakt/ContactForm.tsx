@@ -1,6 +1,6 @@
 'use client';
 
-import { FormEvent, useState } from 'react';
+import { useState } from 'react';
 
 type Fields = {
   name: string;
@@ -38,7 +38,7 @@ export function ContactForm() {
     setErrors((current) => ({ ...current, [key]: undefined }));
   }
 
-  function onSubmit(event: FormEvent<HTMLFormElement>) {
+  function onSubmit(event: React.SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
     const next = validate(fields);
     setErrors(next);
@@ -52,7 +52,7 @@ export function ContactForm() {
         <p className="font-serif text-2xl">Danke für Ihre Nachricht.</p>
         <button
           type="button"
-          className="mt-8 border-b border-[#c4a574] pb-1 font-serif text-stone-900"
+          className="mt-8 border-b border-[#8a4510] pb-1 font-serif text-stone-900"
           onClick={() => {
             setFields(empty);
             setSent(false);

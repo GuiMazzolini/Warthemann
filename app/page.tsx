@@ -51,7 +51,7 @@ export default function Home() {
 
       <div className="-mx-2 mt-14 space-y-6 border-t border-stone-300 bg-card px-6 py-12 pt-10 text-left text-lg leading-relaxed text-stone-900 sm:-mx-6 sm:px-10 lg:mx-0 lg:px-14 lg:py-16">
         <p>
-          <span className="float-left mr-2 font-serif text-5xl leading-none text-[#c4a574]">
+          <span className="float-left mr-2 font-serif text-5xl leading-none text-[#8a4510]">
             S
           </span>
           eit vielen Jahren engagiere ich mich beruflich als Buchhändlerin
@@ -62,7 +62,7 @@ export default function Home() {
           ergänzt meine bisherige Arbeit in Schulen und Kindergärten.
         </p>
         <p>
-          <span className="float-left mr-2 font-serif text-5xl leading-none text-[#c4a574]">
+          <span className="float-left mr-2 font-serif text-5xl leading-none text-[#8a4510]">
             A
           </span>
           ls Literaturpädagogin entwickle ich unterschiedliche Konzepte, mit
@@ -75,7 +75,7 @@ export default function Home() {
           Kompetenzen gestärkt, sondern auch soziale, z.B. Empathiefähigkeit.
         </p>
         <p>
-          <span className="float-left mr-2 font-serif text-5xl leading-none text-[#c4a574]">
+          <span className="float-left mr-2 font-serif text-5xl leading-none text-[#8a4510]">
             U
           </span>
           m mich mit anderen LiteraturvermittlerInnen auszutauschen, mich zu

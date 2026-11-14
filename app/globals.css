@@ -3,16 +3,13 @@
 :root {
   --background: #ffffff;
   --foreground: #2c2416;
-  --card: #e2e8ee;
+  --card: #ffbc66;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-  --font-hand: var(--font-caveat), cursive;
 }
 
 body {
@@ -22,10 +19,10 @@ body {
 }
 
 .bg-card {
-  background-color: #e2e8ee;
+  background-color: #ffbc66;
   background-image:
-    radial-gradient(ellipse at 50% 0%, rgba(197, 208, 220, 0.55), transparent 58%),
-    linear-gradient(135deg, #f4f7fa 0%, #e2e8ee 45%, #dce4ec 100%);
+    radial-gradient(ellipse at 50% 0%, rgba(255, 143, 0, 0.35), transparent 58%),
+    linear-gradient(135deg, #ffe6c7 0%, #ffbc66 45%, #ffa838 100%);
   color: #2c2416;
 }
 

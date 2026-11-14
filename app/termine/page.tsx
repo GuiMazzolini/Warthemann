@@ -39,7 +39,7 @@ function Upcoming({ event, featured }: { event: TermineEvent; featured: boolean 
       <DateBlock day={event.day} month={event.month} size={featured ? 'featured' : 'next'} />
       <div>
         <h2
-          className={`w-fit border-b border-transparent pb-2 font-serif transition-colors duration-300 group-hover/card:border-[#c4a574] ${
+          className={`w-fit border-b border-transparent pb-2 font-serif transition-colors duration-300 group-hover/card:border-[#8a4510] ${
             featured ? 'text-3xl' : 'text-2xl'
           }`}
         >

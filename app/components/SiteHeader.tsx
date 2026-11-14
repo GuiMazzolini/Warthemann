@@ -34,15 +34,15 @@ export function SiteHeader() {
   return (
     <header>
       {isHome && (
-        <div className="relative h-52 sm:h-64">
+        <div className="relative aspect-[1349/219] w-full">
           <Image
-            src="/header-pages.jpg"
+            src="/header-her-site.jpg"
             alt=""
             fill
             priority
             quality={90}
             sizes="100vw"
-            className="object-cover object-center opacity-70"
+            className="object-cover object-center opacity-90"
           />
           <div className="absolute inset-0 flex items-center justify-center px-4">
             <div className="bg-white/90 px-6 py-4 text-center">
