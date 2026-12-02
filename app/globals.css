@@ -26,18 +26,3 @@ body {
   color: #2c2416;
 }
 
-.bg-kinder {
-  background-color: #d7e6f2;
-  background-image:
-    radial-gradient(ellipse at 50% 0%, rgba(186, 207, 224, 0.55), transparent 58%),
-    linear-gradient(135deg, #e9f5fe 0%, #d7e6f2 45%, #d1e2f0 100%);
-  color: #2c2416;
-}
-
-.bg-jugend {
-  background-color: #e2d2ba;
-  background-image:
-    radial-gradient(ellipse at 50% 0%, rgba(196, 165, 116, 0.45), transparent 58%),
-    linear-gradient(135deg, #f4e1c6 0%, #e2d2ba 45%, #dcccb8 100%);
-  color: #2c2416;
-}

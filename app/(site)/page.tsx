@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Kamishibai, StorySuitcase, WorldJourney } from './components/OfferIcons';
+import { Kamishibai, StorySuitcase, WorldJourney } from '../components/OfferIcons';
 
 const offers = [
   {

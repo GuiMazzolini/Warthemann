@@ -7,11 +7,15 @@ import { useEffect, useState } from 'react'
 
 const links = [
   { href: '/angebote', label: 'Angebote' },
-  { href: '/buchempfehlungen', label: 'Buchempfehlungen' },
+  { href: '/beitrag', label: 'Beitrag' },
   { href: '/termine', label: 'Termine' },
   { href: '/vita', label: 'Vita' },
   { href: '/kontakt', label: 'Kontakt' },
 ]
+
+function isCurrent(pathname: string, href: string) {
+  return pathname === href || pathname.startsWith(`${href}/`)
+}
 
 export function SiteHeader() {
   const pathname = usePathname()
@@ -34,7 +38,7 @@ export function SiteHeader() {
   return (
     <header>
       {isHome && (
-        <div className="relative aspect-[1349/219] w-full">
+        <div className="relative aspect-1349/219 w-full">
           <Image
             src="/header-her-site.jpg"
             alt=""
@@ -83,17 +87,23 @@ export function SiteHeader() {
               />
             </span>
           </button>
-          <ul className={`hidden flex-wrap gap-x-6 gap-y-2 text-md md:flex ${isHome ? 'mx-auto' : ''}`}>
-            {links.map((link) => (
-              <li key={link.href}>
-                <Link
-                  href={link.href}
-                  className={pathname === link.href ? 'text-stone-900 underline' : 'text-stone-600'}
-                >
-                  {link.label}
-                </Link>
-              </li>
-            ))}
+          <ul className={`hidden flex-wrap gap-x-4 gap-y-2 text-md md:flex ${isHome ? 'mx-auto' : ''}`}>
+            {links.map((link) => {
+              const current = isCurrent(pathname, link.href)
+              return (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    aria-current={current ? 'page' : undefined}
+                    className={`rounded-md px-3 py-1 ${
+                      current ? 'bg-card text-stone-900' : 'text-stone-600'
+                    }`}
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              )
+            })}
           </ul>
         </div>
         <div
@@ -106,16 +116,17 @@ export function SiteHeader() {
           <div className="min-h-0 overflow-hidden">
             <ul className="border-t border-[#d2a55e] pb-5">
               {links.map((link) => {
-                const current = pathname === link.href
+                const current = isCurrent(pathname, link.href)
                 return (
                   <li key={link.href}>
                     <Link
                       href={link.href}
+                      aria-current={current ? 'page' : undefined}
                       onClick={() => {
-                      window.setTimeout(() => setOpen(false), 0)
-                    }}
-                      className={`mt-4 block w-fit font-serif text-2xl ${
-                        current ? 'border-b border-[#c4a574] text-stone-900' : 'text-stone-600'
+                        window.setTimeout(() => setOpen(false), 0)
+                      }}
+                      className={`mt-4 block w-fit rounded-md px-3 py-1 font-serif text-2xl ${
+                        current ? 'bg-card text-stone-900' : 'text-stone-600'
                       }`}
                     >
                       {link.label}
