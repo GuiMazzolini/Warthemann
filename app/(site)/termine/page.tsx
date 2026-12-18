@@ -1,6 +1,6 @@
 import { Suspense } from 'react';
 import { connection } from 'next/server';
-import { events, type TermineEvent } from './events';
+import { getEvents, type TermineEvent } from './events';
 
 function numberClass(day: string, size: 'featured' | 'next' | 'past') {
   if (day.length > 5) return size === 'past' ? 'text-base' : 'text-xl';
@@ -54,6 +54,7 @@ function Upcoming({ event, featured }: { event: TermineEvent; featured: boolean 
 async function TermineLists() {
   await connection();
 
+  const events = await getEvents();
   const now = new Date();
   const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
   const upcoming = events

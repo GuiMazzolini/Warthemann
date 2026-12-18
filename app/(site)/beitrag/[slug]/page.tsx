@@ -37,7 +37,7 @@ async function BeitragPost({ params }: { params: Promise<{ slug: string }> }) {
           <p className="mt-4 text-center text-sm text-stone-600">{facts.join(' · ')}</p>
         ) : null}
         {post.coverUrl ? (
-          <img src={post.coverUrl} alt="" className="mx-auto mt-10 h-auto w-auto max-h-[28rem] max-w-xs" />
+          <img src={post.coverUrl} alt="" className="mx-auto mt-10 h-auto w-auto max-h-112 max-w-xs" />
         ) : null}
         <PostBody value={post.body} />
       </main>
@@ -52,7 +52,7 @@ async function BeitragPost({ params }: { params: Promise<{ slug: string }> }) {
         {post.title}
       </h1>
       {post.coverUrl ? (
-        <img src={post.coverUrl} alt="" className="mx-auto mt-10 max-h-[28rem] w-auto" />
+        <img src={post.coverUrl} alt="" className="mx-auto mt-10 max-h-112 w-auto" />
       ) : null}
       <PostBody value={post.body} />
     </main>

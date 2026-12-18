@@ -1,4 +1,5 @@
 import type { PortableTextBlock } from '@portabletext/types';
+import { defineQuery } from 'next-sanity';
 import { client } from '../../sanity/client';
 
 export type PostKind = 'buch' | 'beitrag';
@@ -70,75 +71,9 @@ const localPosts: Post[] = [
       picture('beispiel-bild-2', '/angebote/sekundarstufe-left.jpg', 'Ein langes Bücherregal'),
     ],
   },
-  {
-    title: 'Die Prinzessin, die auszog, den Prinzen zu retten',
-    slug: 'die-prinzessin-die-auszog-den-prinzen-zu-retten',
-    date: '2024-03-01',
-    kind: 'buch',
-    age: 'Ab 8 Jahren',
-    group: 'kinder',
-    author: 'Eva Rottmann',
-    publisher: 'Jacoby und Stuart',
-    price: '12€',
-    coverUrl: '/Rotmann.jpg',
-    body: [
-      paragraph(
-        'prinzessin-1',
-        '„Es war einmal eine Prinzessin. Die wohnte in einem Schloss. Wo auch sonst. Wir sind ja hier in einem Märchen. Gewisse Dinge sind in einem Märchen IMMER gleich. Das Schloss steht IMMER auf einem grünen Hügel…“ So beginnt diese feine Geschichte von Eva Rottmann, in der sie die Märchenverhältnisse etwas auf den Kopf stellt! Als nämlich gerade der Prinz seiner Braut gestanden hat, dass er Angst vor „der Sache mit dem Drachen“ hat, steht auch dieser schon etwas wacklig und altersschwach im Thronsaal. Da auch seine Augen nicht mehr so gut sind, verwechselt er die mutige Prinzessin mit dem ängstlichen, kreischenden Prinzen und entführt diesen.',
-      ),
-      paragraph(
-        'prinzessin-2',
-        'Es muss nicht IMMER alles so bleiben, wie es mal war! Verhältnisse können sich ändern, das zeigt Eva Rottmann mit einer gehörigen Portion Humor, sehr passend illustriert von Claire Lenkova.',
-      ),
-    ],
-  },
-  {
-    title: 'Wie ein leuchtender Stern',
-    slug: 'wie-ein-leuchtender-stern',
-    date: '2024-02-01',
-    kind: 'buch',
-    age: 'Junge Erwachsene',
-    group: 'jugend',
-    author: 'Tahereh Mafi',
-    publisher: 'Sauerländer Verlag',
-    price: '16€',
-    coverUrl: '/mafi.jpg',
-    body: [
-      paragraph(
-        'stern-1',
-        'Eine Kleinstadt in den USA: Shadi erlebt als Muslima viele Formen der Diskriminierung. Als auch noch ihr geliebter Bruder bei einem Unfall stirbt, werden die Zustände in ihrer Familie ebenfalls für Shadi unerträglich. Und auch die Beziehung zu ihrer besten Freundin ist getrübt, da diese eifersüchtig ist und befürchtet, dass Shadi in ihren Bruder Ali verliebt ist.',
-      ),
-      paragraph(
-        'stern-2',
-        'Eine mitreißende Liebesgeschichte, ein aufwühlender Roman über Ausgrenzung und Trauer, Freundschaft und Familie!',
-      ),
-    ],
-  },
-  {
-    title: 'Dinge, die so nicht bleiben können',
-    slug: 'dinge-die-so-nicht-bleiben-koennen',
-    date: '2024-01-01',
-    kind: 'buch',
-    age: 'Junge Erwachsene',
-    group: 'jugend',
-    author: 'Michael Gerard Bauer',
-    publisher: 'Hanser Verlag',
-    price: '15€',
-    coverUrl: '/bauer.jpg',
-    body: [
-      paragraph(
-        'dinge-1',
-        'Tag der offenen Tür an einer Uni. Sebastian lernt dort die äußerst schlagfertige und auch etwas schräge Frida kennen. Ein Feuerwerk an witzigen Dialogen und Situationskomik fängt uns als Leser:in ein, um uns dann mit Sebastian, Frida und Tolly auf die Frage zusteuern zu lassen, wieviel meiner Geschichte, meiner Geheimnisse gebe ich preis?',
-      ),
-      paragraph(
-        'dinge-2',
-        'Humor und Tiefgang, eine seltene Mischung im Jugendbuch, wie gut, dass es den australischen Autor Michael Gerard Bauer gibt. Auch sehr empfehlenswert von ihm ist „Nennt mich nicht Ismael“ zum Thema Mobbing.',
-      ),
-    ],
-  },
 ];
 
-const postsQuery = `*[_type == "beitrag" && defined(slug.current)] | order(date desc) {
+const postsQuery = defineQuery(`*[_type == "beitrag" && defined(slug.current)] | order(date desc) {
   title,
   "slug": slug.current,
   date,
@@ -151,9 +86,9 @@ const postsQuery = `*[_type == "beitrag" && defined(slug.current)] | order(date 
   "coverUrl": cover.asset->url,
   "previewUrl": coalesce(cover.asset->url, body[_type == "image"][0].asset->url),
   body
-}`;
+}`);
 
-const postQuery = `*[_type == "beitrag" && slug.current == $slug][0] {
+const postQuery = defineQuery(`*[_type == "beitrag" && slug.current == $slug][0] {
   title,
   "slug": slug.current,
   date,
@@ -165,7 +100,7 @@ const postQuery = `*[_type == "beitrag" && slug.current == $slug][0] {
   price,
   "coverUrl": cover.asset->url,
   body
-}`;
+}`);
 
 function asPost(value: Post): Post {
   return {
