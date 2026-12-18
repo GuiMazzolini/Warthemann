@@ -1,0 +1,4 @@
+[build.environment]
+  # These values are public. "production" also appears throughout the Next.js build,
+  # so Netlify's secret scan would fail the deploy if it searched for them.
+  SECRETS_SCAN_OMIT_KEYS = "NEXT_PUBLIC_SANITY_PROJECT_ID,NEXT_PUBLIC_SANITY_DATASET"
